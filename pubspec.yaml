@@ -17,7 +17,7 @@ environment:
 dependencies:
   dio: ^5.11.1
   talker: ^5.4.3
-  talker_dio_logger: ^5.4.2
+  talker_dio_logger: ^5.4.3
 
 dev_dependencies:
   lints: ^6.1.0
